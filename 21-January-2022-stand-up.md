@@ -4,9 +4,9 @@
 * Plan:
 
 # Phillip
-* Update:
-* Struggle:
-* Plan:
+* Update: Did Aura trailhead and study this week's material
+* Struggle: N/A
+* Plan: Work on P2 and continue the trailheads
 
 # Trevor
 * Update:
