@@ -19,8 +19,8 @@
 * Plan:
 
 # Aileen
-Update: Doing trailheads on aura
-Struggle:
-Plan: Finish trailheads before lunch
+* Update: Doing trailheads on aura
+* Struggle:
+* Plan: Finish trailheads before lunch
 
 
