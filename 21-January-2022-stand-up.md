@@ -1,7 +1,7 @@
 # Lee
-* Update:
-* Struggle:
-* Plan:
+* Update: Learned about Aura and studied more of Experience Cloud
+* Struggle: none
+* Plan: continue working on project 2 
 
 # Phillip
 * Update: Did Aura trailhead and study this week's material
