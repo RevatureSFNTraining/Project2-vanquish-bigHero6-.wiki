@@ -11,9 +11,9 @@ We decided on a book publisher for our Project 2 business.
 * Plan: Work on P2 and continue the trailheads
 
 # Trevor
-* Update:
-* Struggle:
-* Plan:
+* Update: presented p1, did trailhead for project development
+* Struggle: sleepy
+* Plan: work on p2
 
 # Alonso
 * Update: Done with Project 1, rearview mirror
