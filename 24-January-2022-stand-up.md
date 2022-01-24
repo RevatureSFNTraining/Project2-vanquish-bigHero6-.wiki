@@ -32,6 +32,6 @@ Team update: Sergio has been added to the team.
 
 ## Sergio
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Studied for PD1 certification.
+* Struggle: Problems with workflows, process builder, flows.
+* Plans: Get started with Project 2.
