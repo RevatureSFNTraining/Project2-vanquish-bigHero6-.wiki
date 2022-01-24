@@ -26,9 +26,9 @@ Team update: Sergio has been added to the team.
 
 ## Phillip
 
-* Update: 
+* Update: Studied Aura and planned out project
 * Struggle: 
-* Plans: 
+* Plans: Do quizzes, project 2, and study for QC
 
 ## Sergio
 
