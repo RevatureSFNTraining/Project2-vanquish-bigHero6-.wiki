@@ -1,3 +1,5 @@
+Team update: Sergio has been added to the team.
+
 ## Lee
 
 * Update: 
@@ -23,6 +25,12 @@
 * Plans: 
 
 ## Phillip
+
+* Update: 
+* Struggle: 
+* Plans: 
+
+## Sergio
 
 * Update: 
 * Struggle: 
