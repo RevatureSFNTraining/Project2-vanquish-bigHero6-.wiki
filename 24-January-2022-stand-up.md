@@ -8,9 +8,9 @@ Team update: Sergio has been added to the team.
 
 ## Aileen
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Trailheads on aura, Met with group for clarifications
+* Struggle: Distinguishing different uses of "Lightning" term
+* Plans: Proj 2, study packaging
 
 ## Trevor
 
