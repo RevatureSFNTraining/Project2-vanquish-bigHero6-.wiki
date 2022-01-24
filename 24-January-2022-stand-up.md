@@ -20,9 +20,9 @@ Team update: Sergio has been added to the team.
 
 ## Alonso
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: I sketched a couple of ideas for the Volcano Dragon Publishing
+* Struggle: Time management but not as much
+* Plans: To complete a list of fictional books
 
 ## Phillip
 
