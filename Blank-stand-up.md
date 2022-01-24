@@ -12,6 +12,12 @@
 * Struggle: 
 * Plans: 
 
+## Sergio
+
+* Update: 
+* Struggle: 
+* Plans: 
+
 ## Trevor
 
 * Update: 
