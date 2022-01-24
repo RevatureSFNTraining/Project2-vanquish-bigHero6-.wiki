@@ -2,9 +2,9 @@ Team update: Sergio has been added to the team.
 
 ## Lee
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Studied aura 
+* Struggle: getting over being sick
+* Plans: study for the QC on aura and working with the team on project2
 
 ## Aileen
 
