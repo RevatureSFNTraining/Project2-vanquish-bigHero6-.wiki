@@ -12,9 +12,9 @@
 
 ## Trevor
 
-* Update: 
+* Update: helped plan out project
 * Struggle: 
-* Plans: 
+* Plans: Quiz, work on project
 
 ## Alonso
 
