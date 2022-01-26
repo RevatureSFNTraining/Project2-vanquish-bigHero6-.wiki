@@ -2,9 +2,9 @@
 
 ## Lee
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Studied for QC on aura
+* Struggle: Setting up package development to create scratch orgs
+* Plans: Work on triggers and creating the scratch orgs
 
 ## Aileen
 
