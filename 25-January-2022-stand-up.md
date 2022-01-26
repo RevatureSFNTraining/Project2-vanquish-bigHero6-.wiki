@@ -8,9 +8,9 @@
 
 ## Aileen
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Did the trial Dev Hub for cushion, contract form and content 
+* Struggle: Learn package, manifest
+* Plans: Draft trigger on different org
 
 ## Sergio
 
