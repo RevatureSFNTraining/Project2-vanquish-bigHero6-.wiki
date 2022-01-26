@@ -8,9 +8,9 @@
 
 ## Aileen
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Installed package, drafted trigger for preventing deletion of activated contracts
+* Struggle: Installing Lee's package
+* Plans: Work on trigger, study testing
 
 ## Sergio
 
