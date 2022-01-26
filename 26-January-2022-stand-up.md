@@ -14,9 +14,9 @@
 
 ## Sergio
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Studied for PD1 and worked in Package development
+* Struggle: Have issues creating an unlocked package
+* Plans: Work on assigned Trigger
 
 ## Trevor
 
