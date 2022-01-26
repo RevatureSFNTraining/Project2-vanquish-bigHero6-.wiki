@@ -1,4 +1,4 @@
-### 25 January 2022
+### Date/Topic
 
 ## Lee
 
@@ -32,6 +32,6 @@
 
 ## Phillip
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Studied for QC, figured out how to set up package development
+* Struggle: Time Management
+* Plans: Work on Triggers
