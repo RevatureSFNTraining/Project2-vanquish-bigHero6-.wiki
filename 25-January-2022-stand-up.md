@@ -14,9 +14,9 @@
 
 ## Sergio
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Studied for PD1 exam and for Aura QC
+* Struggle: Finding the right information to study for QC
+* Plans: Work in package development
 
 ## Trevor
 
