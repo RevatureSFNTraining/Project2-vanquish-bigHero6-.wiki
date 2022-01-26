@@ -20,9 +20,9 @@
 
 ## Trevor
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: working through aura component trailhead, designing trigger
+* Struggle: events
+* Plans: finish trailhead, install team package to scratch
 
 ## Alonso
 
