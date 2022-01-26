@@ -2,9 +2,9 @@
 
 ## Lee
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Set my scratch org with package development
+* Struggle: Time Management
+* Plans: Work on the trigger and aura components
 
 ## Aileen
 
