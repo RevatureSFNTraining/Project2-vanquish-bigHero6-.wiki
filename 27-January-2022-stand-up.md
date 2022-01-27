@@ -2,9 +2,9 @@
 
 ## Lee
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Made my LWC appear on the Experience Builder have my base trigger done
+* Struggle: none
+* Plans: to finish my LWC task and trigger with tests
 
 ## Aileen
 
