@@ -14,9 +14,9 @@
 
 ## Sergio
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: N/A
+* Struggle: N/A
+* Plans: N/A
 
 ## Trevor
 
