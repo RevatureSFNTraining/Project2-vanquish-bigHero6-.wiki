@@ -32,6 +32,6 @@
 
 ## Phillip
 
-* Update: 
+* Update: Fixed most of the trigger, need to do bulk validation
 * Struggle: 
-* Plans: 
+* Plans: Work on LWC and study week 8 material
