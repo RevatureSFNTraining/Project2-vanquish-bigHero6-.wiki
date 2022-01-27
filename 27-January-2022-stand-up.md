@@ -26,9 +26,9 @@
 
 ## Alonso
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Did first draft of the SVG
+* Struggle: How resource-intensive Visual Studio Code 
+* Plans: To take a Udemy practice exam for the PD1
 
 ## Phillip
 
