@@ -26,9 +26,9 @@
 
 ## Alonso
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Working through Trailhead
+* Struggle: Coming up with one thousand fictional book titles
+* Plans: Scale back the list of fictional book titles to maybe just one hundred
 
 ## Phillip
 
