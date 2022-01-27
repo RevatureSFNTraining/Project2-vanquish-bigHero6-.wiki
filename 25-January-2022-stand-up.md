@@ -26,9 +26,9 @@
 
 ## Alonso
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Sketched Volcano Dragon Publishing logo
+* Struggle: Juggling Project 2 and PD1 retake prep
+* Plans: Make list of one thousand fictional books
 
 ## Phillip
 
