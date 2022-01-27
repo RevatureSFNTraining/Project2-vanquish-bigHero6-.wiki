@@ -14,9 +14,9 @@
 
 ## Sergio
 
-* Update: N/A
-* Struggle: N/A
-* Plans: N/A
+* Update: Finished Trigger to update Review to Anonymous when it's undeleted.
+* Struggle: Update the undeleted reviews. Solved it by creating a new list of undeleted reviews instead of using Trigger.new context variable.
+* Plans: Create a test class for trigger.
 
 ## Trevor
 
