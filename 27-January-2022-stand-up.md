@@ -20,9 +20,9 @@
 
 ## Trevor
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: learned about aura events and visualforce
+* Struggle: c: vs. c. vs. c.
+* Plans: finish trailhead, work on trigger for p1
 
 ## Alonso
 
