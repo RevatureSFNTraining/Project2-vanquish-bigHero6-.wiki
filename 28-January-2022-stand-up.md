@@ -8,11 +8,11 @@
 
 ## Aileen
 
-* Update: 
+* Update: Finished testing trailhead, did test class
 * Struggle: 
-* Plans: 
-
+* Plans: Complete utility for test class, resume search component
 ## Sergio
+
 
 * Update: Designing LWC that shows book details.
 * Struggle: Looking for the appropriate slds. 
