@@ -26,9 +26,9 @@
 
 ## Alonso
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Made some progress on the trigger
+* Struggle: Got hung on how to instantiate `Product2` and then couldn't instantiate `Review` either
+* Plans: To figure that out
 
 ## Phillip
 
