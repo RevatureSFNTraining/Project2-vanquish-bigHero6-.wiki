@@ -14,9 +14,9 @@
 
 ## Sergio
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Designing LWC that shows book details.
+* Struggle: Looking for the appropriate slds. 
+* Plans: Finish Designing LWC.
 
 ## Trevor
 
