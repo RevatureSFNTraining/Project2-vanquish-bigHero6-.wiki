@@ -2,9 +2,9 @@
 
 ## Lee
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Finished my trigger and testing
+* Struggle: thinking of what Aura components are needed to be implemented
+* Plans: Finish LWC and study for the PD1
 
 ## Aileen
 
