@@ -32,6 +32,6 @@
 
 ## Phillip
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Finished trigger and uploaded to github, Designing horizontal and vertical navigation LWC
+* Struggle: scope
+* Plans: Finishing my LWC and study for PD1
