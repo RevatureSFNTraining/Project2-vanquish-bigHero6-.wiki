@@ -20,9 +20,9 @@
 
 ## Trevor
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Finished trigger
+* Struggle: scope creep
+* Plans: write tests for trigger
 
 ## Alonso
 
