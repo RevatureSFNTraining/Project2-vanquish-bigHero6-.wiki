@@ -32,6 +32,6 @@
 
 ## Phillip
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Finished LWC and Aura component, created navigation pages, and studied Visualforce
+* Struggle: Figuring out how to integrate/interact Aura with LWC
+* Plans: finishing up navigation pages with text and study for QC
