@@ -14,9 +14,9 @@
 
 ## Sergio
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Created LWC for bookDetails and LWC for authorDetails.
+* Struggle: Problems with allowing Experience cloud site to let a non-user to call and Apex method.
+* Plans: Finish bookDetails so it can communicate with Shopping cart button. Work on Aura component.
 
 ## Trevor
 
