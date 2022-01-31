@@ -26,9 +26,9 @@
 
 ## Alonso
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Almost done with trigger tests
+* Struggle: Just coordinating GitHub and VS Code
+* Plans: LWC for book details
 
 ## Phillip
 
