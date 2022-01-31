@@ -8,9 +8,9 @@
 
 ## Aileen
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Coded Search LWC, Draft of cart button (without data passing), got VS Code to connect to scratch org - shown on left bottom, deployed apex controllers for contacts and accounts.
+* Struggle: Product search not deploying to org, compile errors for search LWC
+* Plans: compile LWC, work on data passing for cart button, leave out form for contract until all my assignments are finished, PD1 after Proj 2
 
 ## Sergio
 
