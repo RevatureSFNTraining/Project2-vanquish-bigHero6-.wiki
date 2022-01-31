@@ -20,9 +20,9 @@
 
 ## Trevor
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: finished trigger & tests
+* Struggle: nullPointer problem, dealing with Location__c
+* Plans: create LWC & Aura, do test, study for QC
 
 ## Alonso
 
