@@ -20,9 +20,9 @@
 
 ## Trevor
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Published LWC
+* Struggle: nothing
+* Plans: work on visualforce trailheads while waiting on alonso's lwc then make aura component.
 
 ## Alonso
 
