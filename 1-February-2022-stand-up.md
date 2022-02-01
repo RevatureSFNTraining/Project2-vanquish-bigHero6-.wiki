@@ -32,6 +32,6 @@
 
 ## Phillip
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Worked on LWC and aura components
+* Struggle: syntax of aura
+* Plans: Finish up experience site and install packages from my teammates
