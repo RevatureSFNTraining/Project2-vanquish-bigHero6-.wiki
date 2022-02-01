@@ -2,9 +2,9 @@
 
 ## Lee
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Completing my Aura component to interact with Phil's LWC
+* Struggle: high difficulty to make the aura navigation function properly
+* Plans: to have my aura component bundle uploaded to the main org and github
 
 ## Aileen
 
