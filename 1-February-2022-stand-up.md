@@ -8,9 +8,9 @@
 
 ## Aileen
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Working LWC for Accounts, Contacts but w/o styling, Portfolio
+* Struggle: Communication between Cart with counter button and orders
+* Plans: LWC for Product2 - fix names, add some styling, PD1
 
 ## Sergio
 
