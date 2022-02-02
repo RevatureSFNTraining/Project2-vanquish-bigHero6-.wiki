@@ -14,9 +14,9 @@
 
 ## Sergio
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Worked on Aura component that displays Author-book results.
+* Struggle: Trying to display results based on the type of sObject.
+* Plans: Create new org, install base package and transfer LWCs and Aura components.
 
 ## Trevor
 
