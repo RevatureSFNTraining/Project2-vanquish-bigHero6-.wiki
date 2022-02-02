@@ -26,9 +26,9 @@
 
 ## Alonso
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: I have some cover for a few fictional books
+* Struggle: Figuring out how to connect LWC to database
+* Plans: To fake the LWC if I can't figure it out
 
 ## Phillip
 
