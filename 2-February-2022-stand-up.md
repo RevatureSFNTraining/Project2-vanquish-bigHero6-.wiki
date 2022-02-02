@@ -8,7 +8,7 @@
 
 ## Aileen
 
-* Update: Sent link to package on Discord
+* Update: Sent link to package on Discord, studied LWC inside aura
 * Struggle: Code to Github
 * Plans: Update branch in Github, style LWCs
 
