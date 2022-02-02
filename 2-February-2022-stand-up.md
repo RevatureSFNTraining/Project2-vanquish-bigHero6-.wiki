@@ -20,9 +20,9 @@
 
 ## Trevor
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: finished visualforce trailhead and took quiz, researched aura
+* Struggle: scope of work increased
+* Plans: build custom aura component for carousel
 
 ## Alonso
 
