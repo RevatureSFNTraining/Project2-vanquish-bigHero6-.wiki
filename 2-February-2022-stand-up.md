@@ -32,6 +32,6 @@
 
 ## Phillip
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: updated pages on the experience site and themed it and helped out with installing packages onto main org
+* Struggle: scope of project
+* Plans: add lwc and aura parts and everyone else to the main org
