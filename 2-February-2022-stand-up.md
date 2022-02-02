@@ -8,9 +8,9 @@
 
 ## Aileen
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Sent link to package on Discord
+* Struggle: Code to Github
+* Plans: Update branch in Github, style LWCs
 
 ## Sergio
 
