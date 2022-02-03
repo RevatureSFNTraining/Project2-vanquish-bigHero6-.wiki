@@ -2,9 +2,9 @@
 
 ## Lee
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: I updated the experience builder site and coordinated with my team to make sure the project parts were all completed
+* Struggle: presentation jitters
+* Plans: practicing before the presentation and performing one last test of the package deployment 
 
 ## Aileen
 
