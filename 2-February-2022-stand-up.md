@@ -14,9 +14,9 @@
 
 ## Sergio
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Took the PD1 test. Worked on components to show properly in Experience Site.
+* Struggle: Problems getting attributes that were undefined.
+* Plans: Work on Aura component (searchResults) to make it communicate with LWC (searchBox). Prepare for P2 presentation. 
 
 ## Trevor
 
