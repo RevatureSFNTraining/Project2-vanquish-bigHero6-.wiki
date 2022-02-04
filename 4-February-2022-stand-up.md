@@ -14,9 +14,9 @@
 
 ## Sergio
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Reviewed topics for UI.
+* Struggle: None.
+* Plans: Review Apex topics.
 
 ## Trevor
 
