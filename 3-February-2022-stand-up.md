@@ -14,9 +14,9 @@
 
 ## Sergio
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Tested LWC and Aura components in Team's Experience site.
+* Struggle: Upload the right controllers.
+* Plans: Review past topics.
 
 ## Trevor
 
