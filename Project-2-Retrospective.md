@@ -12,7 +12,7 @@
 * Time management/prioritization
 * Communication barriers amongst the team about requirements/scope
 * Package development was a difficult process to implement 
-* Github issues - Aileen
+* Github issues
 
 
 **Lessons Learned:**
