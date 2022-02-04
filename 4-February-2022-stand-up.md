@@ -8,9 +8,9 @@
 
 ## Aileen
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Continued with aura trailhead last night, started Focus on Force on a topic exam
+* Struggle: Sandbox questions on Focus on Force
+* Plans: Study sandboxes, continue with PD 1 prep, finish aura trailhead
 
 ## Sergio
 
