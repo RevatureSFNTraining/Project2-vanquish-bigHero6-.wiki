@@ -26,9 +26,9 @@
 
 ## Alonso
 
-* Update: N/A
-* Struggle: N/A
-* Plans: N/A
+* Update: Practicing for speaking about LWC for the presentation
+* Struggle: Aura components
+* Plans: Give the presentation
 
 ## Phillip
 
