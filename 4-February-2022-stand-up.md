@@ -20,9 +20,9 @@
 
 ## Trevor
 
-* Update: 
+* Update: we did an awesome presentation
 * Struggle: 
-* Plans: 
+* Plans: learn about p3, study developer
 
 ## Alonso
 
