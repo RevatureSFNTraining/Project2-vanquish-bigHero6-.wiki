@@ -6,7 +6,7 @@
 * Created successful Triggers and Tests with best practices
 * Good implementation and understanding with LWC and Aura components
 
-**Struggles:**:
+**Struggles**:
 ------------------------------
 * Sharing code between the team
 * Time management/prioritization
