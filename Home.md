@@ -10,4 +10,5 @@ Welcome to the Project2-vanquish-bigHero6- wiki!
 * [[1 February 2022 stand up]]
 * [[2 February 2022 stand up]]
 * [[3 February 2022 stand up]]
+* [[4 February 2022 stand up]]
 * [[Blank stand up]]
