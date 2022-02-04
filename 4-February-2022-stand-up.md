@@ -32,6 +32,6 @@
 
 ## Phillip
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Project 3 presentation
+* Struggle: N/A
+* Plans: Prepare for P3 and study for Pd1 retake
