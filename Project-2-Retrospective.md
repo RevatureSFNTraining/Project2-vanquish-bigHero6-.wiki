@@ -12,7 +12,13 @@
 * Time management/prioritization
 * Communication barriers amongst the team about requirements/scope
 * Package development was a difficult process to implement 
+* Github issues - Aileen
 
 
 **Lessons Learned:**
 ------------------------------
+* We overcame our presentation anxiety
+* We each became better developers through struggles with Aura, LWC, and Apex
+* Simplicity is the best practice for implementation and designing features
+* Better communication and troubleshooting/solving problems
+* Practicing the presentation helped out immensely
