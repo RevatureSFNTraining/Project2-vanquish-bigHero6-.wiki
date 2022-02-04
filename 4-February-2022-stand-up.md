@@ -2,9 +2,9 @@
 
 ## Lee
 
-* Update: 
-* Struggle: 
-* Plans: 
+* Update: Completed Project 2 and presented the presentation
+* Struggle: none
+* Plans: Study for Pd1 and prep for project 3
 
 ## Aileen
 
